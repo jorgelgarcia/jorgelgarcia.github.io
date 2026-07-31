@@ -5,6 +5,11 @@ permalink: /research/
 ---
 <style>body {text-align: justify}</style>
 ## Working Papers
+19\. <u>What Happens After Child Removal? Foster Placement, Family Reunification, and Subsequent Transitions</u> (with Yaxin Wang). 
+* [Current version](https://www.dropbox.com/scl/fi/akwpyotdkxpftu1m7ht6t/fostersc_paper_2026-07-31a_jlg.pdf?rlkey=gsdh71lguf5ufmguzu2dxe8d4&st=b2vjpbwa&dl=0)
+* [Appendix](https://www.dropbox.com/scl/fi/tzmtu4nurg9ffurjh18g2/fostersc_appendix_2026-07-31a_jlg.pdf?rlkey=d1qtdj54ezun12bihl0xb8dym&st=dcg4cxet&dl=0)
+<br/>
+
 18\. <u>Basic Income and the Dynamics of Employment and Human Capital in a Non-Urban Disadvantaged Setting</u> (with Patrick Warren and L. Reed Watson). 
 * [Current version](https://www.dropbox.com/scl/fi/3spj51txl6rf3g93mjwt9/bid_paper_2025-05-29a_jlg.pdf?rlkey=5r9mk3wqz2toavwwdwo9d0ooz&st=t6jxnlxn&dl=0)
 * [Appendix](https://www.dropbox.com/scl/fi/azui99a9w66gpt3cir7sy/bid_appendix_2025-05-13a_jlg.pdf?rlkey=3ekshxbpcb3mj81rsvss5yzy8&st=mjwsm3iv&dl=0)
