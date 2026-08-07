@@ -18,7 +18,7 @@ permalink: /research/
 ## Publications
 17\. <u>Reexamining a Multisite Early Childhood Education Program: Gradual Scale-Up, Birth Spacing, and Parental Investment</u> (with William Dougan and Illia Polovnikov). 2026. <em><b>Journal of Political Economy Microeconomics</b></em>. 4:3. pp. 749-796.
 * Lead article
-* [Accepted version](https://www.dropbox.com/scl/fi/afz1at2dhss5gqb7n5xtp/gsbspi_paper_01-14-2025a_jlg.pdf?rlkey=s0bm5e37027et0hnj3iuoyhfh&st=eggs7kae&dl=0)
+* [Published version](https://www.dropbox.com/scl/fi/6ruyd4greqcxj3a4ubp6q/230254.pdf?rlkey=pzgvvsc1nswpvhmx99yalz3kw&st=jmy1qwuj&dl=0)
 * [Appendix](https://www.dropbox.com/scl/fi/xv51erjbg0xaznjjil7qa/gsbspi_appendix_01-14-2025a_jlg.pdf?rlkey=lmf6uhhhkkbkdoqn3ier0fcpg&st=ent6l36u&dl=0)
 * [Older working-paper version](https://www.dropbox.com/scl/fi/udo4s7c5kb3pclros6xro/w31694.pdf?rlkey=lq2wacji57tpch7et2zp0ev7a&dl=0)
 <br/>
