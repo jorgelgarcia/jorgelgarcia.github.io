@@ -6,8 +6,8 @@ permalink: /research/
 <style>body {text-align: justify}</style>
 ## Working Papers
 19\. <u>What Happens After Child Removal? Foster Placement, Family Reunification, and Subsequent Transitions</u> (with Yaxin Wang). 
-* [Current version](https://www.dropbox.com/scl/fi/akwpyotdkxpftu1m7ht6t/fostersc_paper_2026-07-31a_jlg.pdf?rlkey=gsdh71lguf5ufmguzu2dxe8d4&st=b2vjpbwa&dl=0)
-* [Appendix](https://www.dropbox.com/scl/fi/tzmtu4nurg9ffurjh18g2/fostersc_appendix_2026-07-31a_jlg.pdf?rlkey=d1qtdj54ezun12bihl0xb8dym&st=dcg4cxet&dl=0)
+* [Current version](https://www.dropbox.com/scl/fi/8bpxgjy6imlkwcd6ta2fk/fostersc_paper_2026-08-07a_jlg.pdf?rlkey=2dii18wmszblsd0gzrx515y2x&st=x13b34gx&dl=0)
+* [Appendix](https://www.dropbox.com/scl/fi/wobmluossbn6mhyb10lzf/fostersc_appendix_2026-08-07a_jlg.pdf?rlkey=bhvcqs1mv4fkzwt5f97t7t29n&st=vifgfw2k&dl=0)
 <br/>
 
 18\. <u>Basic Income and the Dynamics of Employment and Human Capital in a Non-Urban Disadvantaged Setting</u> (with Patrick Warren and L. Reed Watson). 
@@ -16,7 +16,8 @@ permalink: /research/
 <br/>
 
 ## Publications
-17\. <u>Reexamining a Multisite Early Childhood Education Program: Gradual Scale-Up, Birth Spacing, and Parental Investment</u> (with William Dougan and Illia Polovnikov). 2026. <em><b>Journal of Political Economy Microeconomics</b></em>. Accepted.
+17\. <u>Reexamining a Multisite Early Childhood Education Program: Gradual Scale-Up, Birth Spacing, and Parental Investment</u> (with William Dougan and Illia Polovnikov). 2026. <em><b>Journal of Political Economy Microeconomics</b></em>. 4:3. pp. 749-796.
+* Lead article
 * [Accepted version](https://www.dropbox.com/scl/fi/afz1at2dhss5gqb7n5xtp/gsbspi_paper_01-14-2025a_jlg.pdf?rlkey=s0bm5e37027et0hnj3iuoyhfh&st=eggs7kae&dl=0)
 * [Appendix](https://www.dropbox.com/scl/fi/xv51erjbg0xaznjjil7qa/gsbspi_appendix_01-14-2025a_jlg.pdf?rlkey=lmf6uhhhkkbkdoqn3ier0fcpg&st=ent6l36u&dl=0)
 * [Older working-paper version](https://www.dropbox.com/scl/fi/udo4s7c5kb3pclros6xro/w31694.pdf?rlkey=lq2wacji57tpch7et2zp0ev7a&dl=0)
