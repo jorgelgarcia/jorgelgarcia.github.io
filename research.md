@@ -6,7 +6,7 @@ permalink: /research/
 <style>body {text-align: justify}</style>
 ## Working Papers
 19\. <u>What Happens After Child Removal? Foster Placement, Family Reunification, and Subsequent Transitions</u> (with Yaxin Wang). 
-* [Current version](https://www.dropbox.com/scl/fi/8bpxgjy6imlkwcd6ta2fk/fostersc_paper_2026-08-07a_jlg.pdf?rlkey=2dii18wmszblsd0gzrx515y2x&st=x13b34gx&dl=0)
+* [Current version](https://www.dropbox.com/scl/fi/49nn0kj7j7y7yva8byvr8/fostersc_paper_2026-08-17a_jlg.pdf?rlkey=969kxyorxmzw1av213b6vkjv9&st=9tabh94p&dl=0)
 * [Appendix](https://www.dropbox.com/scl/fi/wobmluossbn6mhyb10lzf/fostersc_appendix_2026-08-07a_jlg.pdf?rlkey=bhvcqs1mv4fkzwt5f97t7t29n&st=vifgfw2k&dl=0)
 <br/>
 
