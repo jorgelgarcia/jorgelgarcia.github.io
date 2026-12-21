@@ -1,11 +1,13 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
   {% include head.html %}
 
-  <body>
+  <body{% if page.body_class %} class="{{ page.body_class }}"{% endif %}>
 
-    {% include header.html %}
+    {% unless page.body_class == 'profile-page' %}
+      {% include header.html %}
+    {% endunless %}
 
     <div class="page-content">
       <div class="wrapper">

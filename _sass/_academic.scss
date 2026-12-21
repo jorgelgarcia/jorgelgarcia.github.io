@@ -1,0 +1,273 @@
+// The profile and bibliography share a type scale and a restrained link color.
+$academic-ink: #262322;
+$academic-muted: #615a57;
+$academic-accent: #792f3b;
+$academic-rule: #ded8d2;
+
+.profile-page, .research-page {
+    color: $academic-ink;
+    background: #fffefa;
+    font: 400 1.3rem/1.5 Baskerville, "Times New Roman", serif;
+
+    .wrapper {
+        max-width: 65rem;
+        padding: 0 5%;
+    }
+
+    a {
+        color: $academic-accent;
+        text-underline-offset: .17em;
+        &:hover, &:focus-visible { text-decoration: underline; }
+    }
+
+    .profile-links, .post-content ul {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        list-style: none;
+        gap: .25rem 1.55em;
+        // Clip the dot before the first item on each wrapped line.
+        clip-path: inset(-.35em);
+        > * { position: relative; }
+        > * + *:before {
+            content: "·";
+            position: absolute;
+            left: -.9em;
+            color: #a69188;
+        }
+    }
+}
+
+// All layouts use the same contact and profile links below the page content.
+.site-footer {
+    padding-bottom: 1.5rem;
+    text-align: left;
+    color: $academic-muted;
+    font: 400 1.05rem/1.5 Baskerville, "Times New Roman", serif;
+
+    .wrapper { max-width: 59rem; padding: 0 5%; }
+    .footer-col-wrapper {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: .5rem 1rem;
+        padding-top: 1.15rem;
+        border-top: 1px solid $academic-rule;
+    }
+
+    ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: .4rem 1.2rem;
+        margin: 0;
+        list-style: none;
+    }
+
+    a {
+        color: inherit;
+        text-underline-offset: .17em;
+        &:hover, &:focus-visible { text-decoration: underline; }
+    }
+}
+
+.profile-page .site-footer .wrapper { max-width: 65rem; }
+
+.profile-page .page-content {
+    padding: 4.5rem 0 3.75rem;
+}
+
+.profile {
+    display: grid;
+    grid-template-columns: 1fr 33.5%;
+    column-gap: 5.5%;
+    align-items: start;
+
+    .profile-heading {
+        margin-bottom: 1.6rem;
+
+        h1 {
+            font-size: 3.3rem;
+            line-height: 1.1;
+            color: $academic-ink;
+            font-weight: 400;
+            margin-bottom: .65rem;
+        }
+
+        p, .affiliations {
+            font-style: italic;
+            color: $academic-muted;
+            line-height: 1.4;
+            margin: 0;
+        }
+        p span { white-space: nowrap; }
+        .affiliations {
+            display: flex;
+            list-style: none;
+            font-size: .88em;
+            font-size: clamp(1rem, 1.58vw, 1.144rem);
+            margin-top: .2rem;
+
+            abbr { text-decoration: none; }
+            li + li:before { content: "·"; color: #a69188; margin: 0 .55em; }
+        }
+    }
+
+    .portrait {
+        grid-column: 2;
+        grid-row: 1 / 3;
+        align-self: center;
+        width: 100%;
+        height: auto;
+    }
+
+    .introduction p {
+        text-align: justify;
+        margin: 0 0 1rem;
+    }
+
+    .profile-links { margin-top: 1.7rem; }
+}
+
+.research-page {
+    .wrapper { max-width: 59rem; }
+    .site-header {
+        background: transparent;
+        border: 0;
+        padding-top: 2rem;
+
+        .wrapper {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: .5rem 1rem;
+            &:after { display: none; }
+        }
+    }
+
+    .site-title { color: $academic-ink; font-size: 2rem; }
+
+    // Both links fit directly in the masthead, even on a phone.
+    .site-nav {
+        position: static;
+        background: none;
+        border: 0;
+        .menu-icon { display: none; }
+        .trigger { display: block; padding: 0; }
+        .menu {
+            display: flex;
+            gap: 1.3rem;
+            position: static;
+            box-shadow: none;
+            border: 0;
+            padding: 0;
+            min-width: 0;
+            li { margin: 0; padding: 0; height: auto; border: 0; }
+            a { color: $academic-accent; background: none; padding: 0; }
+        }
+    }
+
+    .page-content { padding: 1.75rem 0 1rem; }
+    .post-header { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+    .post-content {
+        h2 {
+            font-size: 1.9rem;
+            border-bottom: 1px solid $academic-rule;
+            padding-bottom: .35rem;
+            margin-bottom: 1.4rem;
+        }
+        h2:not(:first-child) { margin-top: 2.5rem; }
+        p {
+            position: relative;
+            margin: 0 0 .3rem 2em;
+            text-align: justify;
+            -webkit-hyphens: auto;
+            hyphens: auto;
+        }
+        .paper-number {
+            position: absolute;
+            right: 100%;
+            margin-right: .65em;
+            color: $academic-muted;
+        }
+        u {
+            text-decoration-color: #bcb0a6;
+            text-decoration-thickness: 1px;
+            text-underline-offset: .15em;
+        }
+        ul {
+            margin: 0 0 1.9rem 2.6rem;
+            font-size: 1.1rem;
+        }
+        .publication-note { font-style: italic; color: $academic-muted; }
+    }
+}
+
+@media (max-width: 65rem) {
+    .profile .profile-heading .affiliations {
+        display: block;
+        font-size: .88em;
+        li + li:before { content: none; }
+    }
+}
+
+@media (max-width: 54rem) {
+    .profile-page, .research-page { font-size: 1.17rem; }
+    .profile-page .page-content { padding: 2.5rem 0; }
+    .profile {
+        grid-template-columns: 1fr 27%;
+        column-gap: 5%;
+        row-gap: 1.7rem;
+        .profile-heading { margin: 0; align-self: center; }
+        .profile-heading h1 { font-size: 2.6rem; }
+        .portrait { grid-row: 1; }
+        .introduction { grid-column: 1 / -1; }
+        .introduction p {
+            -webkit-hyphens: auto;
+            hyphens: auto;
+            hyphenate-limit-chars: 7 3 4;
+        }
+    }
+    .research-page .post-content ul { margin-left: 2.34rem; }
+}
+
+@media (max-width: 35rem) {
+    .profile-page .page-content { padding-top: 1.6rem; }
+    .profile {
+        grid-template-columns: 1fr 29%;
+        column-gap: 4%;
+        row-gap: 1.3rem;
+        .profile-heading h1 { font-size: 1.9rem; font-size: clamp(1.55rem, 7.75vw, 2.3rem); }
+        .profile-heading p { font-size: 1.02rem; }
+        .profile-heading .affiliations { font-size: .96rem; }
+        .profile-links {
+            font-size: 1.04rem;
+            column-gap: 1em;
+            > a + a:before { left: -.62em; }
+        }
+    }
+    .research-page {
+        .site-header { padding-top: 1.1rem; }
+        .site-title { font-size: 1.6rem; }
+        .site-nav .menu { gap: .8rem; letter-spacing: normal; }
+        .page-content { padding-top: 1rem; }
+        .post-content {
+            h2 { font-size: 1.6rem; }
+            p { margin-left: 0; }
+            .paper-number { position: static; margin-right: 0; }
+            ul { margin-left: 0; font-size: 1.02rem; }
+        }
+    }
+}
+
+@media (max-width: 23rem) {
+    .site-footer {
+        font-size: .96rem;
+        ul { column-gap: .75rem; }
+    }
+    .profile .profile-links { font-size: .94rem; }
+    .research-page .site-title { font-size: 1.38rem; }
+    .research-page .site-nav .menu { gap: .6rem; font-size: .95rem; }
+}
