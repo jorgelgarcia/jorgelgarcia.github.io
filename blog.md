@@ -14,6 +14,7 @@ Tell us about your blog. Hopefully it's cool.
     <li class="listing-seperator">{{ y }}</li>
   {% endif %}
   <li class="listing-item">
+    {% for category in post.categories %}{% if site.categories[category].first.url == post.url %}<span id="{{ category | slugify }}"></span>{% endif %}{% endfor %}
     <time datetime="{{ post.date | date:"%Y-%m-%d" }}">{{ post.date | date:"%Y-%m-%d" }}</time>
     <a href="{{ post.url }}" title="{{ post.title }}">{{ post.title }}</a>
   </li>

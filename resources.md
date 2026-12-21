@@ -36,10 +36,6 @@ I use these coarse notes as rough guides for teaching my econometrics classes. T
 13. [Variance](https://www.dropbox.com/s/0tksmn23cp5auv9/topic12_varianceestimation.pdf?dl=0).
 <br />
 
-The public GitHub repository for these notes is [here](https://github.com/jorgelgarcia/econ900-02). Anyone can fork the repository to create another version of the notes.
-<br />
-<br />
-
 ### Introductory Empirical Design for Causal Inference
 1. [Binary Choice](https://www.dropbox.com/s/wbdjg80qctm63tv/topic1_binary.pdf?dl=0). 
 
@@ -60,8 +56,4 @@ The public GitHub repository for these notes is [here](https://github.com/jorgel
 9. [Regression Discontinuity](https://www.dropbox.com/s/q70umakfgvoiaxl/topic9_rdd.pdf?dl=0). 
 
 10. [General Method of Moments](https://www.dropbox.com/s/aykxh62gmeuclgp/topic10_gmm.pdf?dl=0). 
-<br />
-
-The public GitHub repository for these notes is [here](https://github.com/jorgelgarcia/econ900-03). Anyone can fork the repository to create another version of the notes.
-<br />
 <br />

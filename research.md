@@ -58,7 +58,7 @@ permalink: /research/
 
 * [Published version](https://www.dropbox.com/s/q9ef27a35xfkpuy/722936.pdf?dl=0)
 * [Appendix](https://www.dropbox.com/s/vor0ypc15d6oa7c/perrysecondgen_appendix_08-26-2022a_jlg.pdf?dl=0)
-* [NBER summary](https://www.nber.org/digest-202110/intergenerational-impacts-perry-preschool-project)
+* [NBER summary](https://www.nber.org/digest/202110/intergenerational-impacts-perry-preschool-project)
 
 <span class="paper-number">10.</span> <u>Parenting Promotes Social Mobility Within and Across Generations</u> (with James J. Heckman). 2023. <em>Annual Review of Economics</em>. 15:1. pp. 349–388.
 
@@ -98,7 +98,7 @@ permalink: /research/
 
 * <span class="publication-note">Invited book chapter</span>
 * [Published version](https://www.dropbox.com/s/u60uewgz4asd5os/c13489.pdf?dl=0)
-* [VoxEU article](https://voxeu.org/article/early-childhood-education-and-social-mobility)
+* [VoxEU article](https://cepr.org/voxeu/columns/early-childhood-education-and-social-mobility)
 
 <span class="paper-number">2.</span> <u>The Price of Fringe Benefits when Formal and Informal Labor Markets Coexist</u> (with David Argente). 2015. <em>IZA Journal of Labor Economics</em>. 4:1. pp. 1–12.
 

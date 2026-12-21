@@ -2,7 +2,6 @@
 title: Jorge Luis García
 email: jlgarcia@tamu.edu
 baseurl: "" # the subpath of your site, e.g. /blog/
-url: "http://yourdomain.com" # the base hostname & protocol for your site
 github_username:  jorgelgarcia
 google_scholar_id: SmFz3DIAAAAJ
 orcid_id: 0000-0001-7724-6541
@@ -11,7 +10,7 @@ orcid_id: 0000-0001-7724-6541
 markdown: kramdown
 
 # Other options
-permalink: blog/:year/:month/:title
+permalink: blog/:year/:month/:title.html
 job.title: "Assistant Professor"
 excerpt_separator: "<!--more-->"
 

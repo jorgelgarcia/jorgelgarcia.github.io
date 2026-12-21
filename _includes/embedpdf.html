@@ -1,1 +1,2 @@
-<iframe src="//docs.google.com/viewer?url=https://dl.dropboxusercontent.com/s/{{ include.code}}?dl=0&hl=en_US&embedded=true" class="gde-frame" style="width:{{include.width}}%; height:{{include.height}}px; border: none;" scrolling="no"></iframe>
+{% capture pdf_url %}https://dl.dropboxusercontent.com/scl/fi/{{ include.code }}{% endcapture %}
+<iframe title="CV" src="https://docs.google.com/viewer?url={{ pdf_url | url_encode }}&amp;hl=en_US&amp;embedded=true" class="gde-frame" style="width:{{include.width}}%; height:{{include.height}}px; border: none;" scrolling="no"></iframe>
